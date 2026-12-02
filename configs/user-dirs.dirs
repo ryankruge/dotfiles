@@ -1,5 +1,5 @@
 #  XDG User Directories
-#  ~/.config/user-dirs.dirs
+#  ~/.config/
 
 XDG_DOWNLOAD_DIR="$HOME/"
 XDG_DOCUMENTS_DIR="$HOME/"

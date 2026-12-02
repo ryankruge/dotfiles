@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [ "$EUID" -ne 0 ]
+    then echo "Please run as root."
+    exit
+fi
+
+cp -rf ./apps/assets/* /usr/local/bin/
+cp -rf ./backgrounds/* /usr/share/backgrounds/
+cp -rf ./fonts/* /usr/share/fonts/
+cp -rf ./ascii/* /usr/share/ascii/
+
+echo "Copied assets to respective folders."
